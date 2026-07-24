@@ -1,0 +1,744 @@
+== Deoxys-Attack ==
+15§1§Nv  1§Leer
+15§1§Nv  1§Wrap
+15§1§Nv  7§Night Shade
+15§1§Nv 13§Teleport
+15§1§Nv 19§Taunt
+15§1§Nv 25§Pursuit
+15§1§Nv 31§Psychic
+15§1§Nv 37§Superpower
+15§1§Nv 43§Psycho Shift
+15§1§Nv 49§Zen Headbutt
+15§1§Nv 55§Cosmic Power
+15§1§Nv 61§Zap Cannon
+15§1§Nv 67§Psycho Boost
+15§1§Nv 73§Hyper Beam
+15§4§CT 03§Psyshock
+15§4§CT 04§Calm Mind
+15§4§CT 06§Toxic
+15§4§CT 10§Hidden Power
+15§4§CT 11§Sunny Day
+15§4§CT 12§Taunt
+15§4§CT 13§Ice Beam
+15§4§CT 15§Hyper Beam
+15§4§CT 16§Light Screen
+15§4§CT 17§Protect
+15§4§CT 18§Rain Dance
+15§4§CT 20§Safeguard
+15§4§CT 21§Frustration
+15§4§CT 22§Solar Beam
+15§4§CT 24§Thunderbolt
+15§4§CT 25§Thunder
+15§4§CT 27§Return
+15§4§CT 29§Psychic
+15§4§CT 30§Shadow Ball
+15§4§CT 31§Brick Break
+15§4§CT 32§Double Team
+15§4§CT 33§Reflect
+15§4§CT 39§Rock Tomb
+15§4§CT 40§Aerial Ace
+15§4§CT 41§Torment
+15§4§CT 42§Facade
+15§4§CT 44§Rest
+15§4§CT 47§Low Sweep
+15§4§CT 48§Round
+15§4§CT 52§Focus Blast
+15§4§CT 53§Energy Ball
+15§4§CT 56§Fling
+15§4§CT 57§Charge Beam
+15§4§CT 59§Brutal Swing
+15§4§CT 68§Giga Impact
+15§4§CT 73§Thunder Wave
+15§4§CT 77§Psych Up
+15§4§CT 80§Rock Slide
+15§4§CT 84§Poison Jab
+15§4§CT 85§Dream Eater
+15§4§CT 86§Grass Knot
+15§4§CT 87§Swagger
+15§4§CT 88§Sleep Talk
+15§4§CT 90§Substitute
+15§4§CT 91§Flash Cannon
+15§4§CT 92§Trick Room
+15§4§CT 97§Dark Pulse
+15§4§CT100§Confide
+== Deoxys-Defense ==
+15§1§Nv  1§Leer
+15§1§Nv  1§Wrap
+15§1§Nv  7§Night Shade
+15§1§Nv 13§Teleport
+15§1§Nv 19§Knock Off
+15§1§Nv 25§Spikes
+15§1§Nv 31§Psychic
+15§1§Nv 37§Snatch
+15§1§Nv 43§Psycho Shift
+15§1§Nv 49§Zen Headbutt
+15§1§Nv 55§Iron Defense
+15§1§Nv 55§Amnesia
+15§1§Nv 61§Recover
+15§1§Nv 67§Psycho Boost
+15§1§Nv 73§Counter
+15§1§Nv 73§Mirror Coat
+15§4§CT 03§Psyshock
+15§4§CT 04§Calm Mind
+15§4§CT 06§Toxic
+15§4§CT 10§Hidden Power
+15§4§CT 11§Sunny Day
+15§4§CT 12§Taunt
+15§4§CT 13§Ice Beam
+15§4§CT 15§Hyper Beam
+15§4§CT 16§Light Screen
+15§4§CT 17§Protect
+15§4§CT 18§Rain Dance
+15§4§CT 20§Safeguard
+15§4§CT 21§Frustration
+15§4§CT 22§Solar Beam
+15§4§CT 24§Thunderbolt
+15§4§CT 25§Thunder
+15§4§CT 27§Return
+15§4§CT 29§Psychic
+15§4§CT 30§Shadow Ball
+15§4§CT 31§Brick Break
+15§4§CT 32§Double Team
+15§4§CT 33§Reflect
+15§4§CT 39§Rock Tomb
+15§4§CT 40§Aerial Ace
+15§4§CT 41§Torment
+15§4§CT 42§Facade
+15§4§CT 44§Rest
+15§4§CT 47§Low Sweep
+15§4§CT 48§Round
+15§4§CT 52§Focus Blast
+15§4§CT 53§Energy Ball
+15§4§CT 56§Fling
+15§4§CT 57§Charge Beam
+15§4§CT 59§Brutal Swing
+15§4§CT 68§Giga Impact
+15§4§CT 73§Thunder Wave
+15§4§CT 77§Psych Up
+15§4§CT 80§Rock Slide
+15§4§CT 84§Poison Jab
+15§4§CT 85§Dream Eater
+15§4§CT 86§Grass Knot
+15§4§CT 87§Swagger
+15§4§CT 88§Sleep Talk
+15§4§CT 90§Substitute
+15§4§CT 91§Flash Cannon
+15§4§CT 92§Trick Room
+15§4§CT 97§Dark Pulse
+15§4§CT100§Confide
+== Deoxys-Speed ==
+15§1§Nv  1§Leer
+15§1§Nv  1§Wrap
+15§1§Nv  7§Night Shade
+15§1§Nv 13§Double Team
+15§1§Nv 19§Knock Off
+15§1§Nv 25§Pursuit
+15§1§Nv 31§Psychic
+15§1§Nv 37§Swift
+15§1§Nv 43§Psycho Shift
+15§1§Nv 49§Zen Headbutt
+15§1§Nv 55§Agility
+15§1§Nv 61§Recover
+15§1§Nv 67§Psycho Boost
+15§1§Nv 73§Extreme Speed
+15§4§CT 03§Psyshock
+15§4§CT 04§Calm Mind
+15§4§CT 06§Toxic
+15§4§CT 10§Hidden Power
+15§4§CT 11§Sunny Day
+15§4§CT 12§Taunt
+15§4§CT 13§Ice Beam
+15§4§CT 15§Hyper Beam
+15§4§CT 16§Light Screen
+15§4§CT 17§Protect
+15§4§CT 18§Rain Dance
+15§4§CT 20§Safeguard
+15§4§CT 21§Frustration
+15§4§CT 22§Solar Beam
+15§4§CT 24§Thunderbolt
+15§4§CT 25§Thunder
+15§4§CT 27§Return
+15§4§CT 29§Psychic
+15§4§CT 30§Shadow Ball
+15§4§CT 31§Brick Break
+15§4§CT 32§Double Team
+15§4§CT 33§Reflect
+15§4§CT 39§Rock Tomb
+15§4§CT 40§Aerial Ace
+15§4§CT 41§Torment
+15§4§CT 42§Facade
+15§4§CT 44§Rest
+15§4§CT 47§Low Sweep
+15§4§CT 48§Round
+15§4§CT 52§Focus Blast
+15§4§CT 53§Energy Ball
+15§4§CT 56§Fling
+15§4§CT 57§Charge Beam
+15§4§CT 59§Brutal Swing
+15§4§CT 68§Giga Impact
+15§4§CT 73§Thunder Wave
+15§4§CT 77§Psych Up
+15§4§CT 80§Rock Slide
+15§4§CT 84§Poison Jab
+15§4§CT 85§Dream Eater
+15§4§CT 86§Grass Knot
+15§4§CT 87§Swagger
+15§4§CT 88§Sleep Talk
+15§4§CT 90§Substitute
+15§4§CT 91§Flash Cannon
+15§4§CT 92§Trick Room
+15§4§CT 97§Dark Pulse
+15§4§CT100§Confide
+== Wormadam-Sandy ==
+15§1§Nv  1§Quiver Dance
+15§1§Nv  1§Quiver Dance
+15§1§Nv  1§Sucker Punch
+15§1§Nv  1§Tackle
+15§1§Nv  1§Protect
+15§1§Nv  1§Bug Bite
+15§1§Nv 10§Protect
+15§1§Nv 15§Bug Bite
+15§1§Nv 20§Hidden Power
+15§1§Nv 23§Confusion
+15§1§Nv 26§Rock Blast
+15§1§Nv 29§Harden
+15§1§Nv 32§Psybeam
+15§1§Nv 35§Captivate
+15§1§Nv 38§Flail
+15§1§Nv 41§Attract
+15§1§Nv 44§Psychic
+15§1§Nv 47§Fissure
+15§1§Nv 50§Bug Buzz
+15§4§CT 06§Toxic
+15§4§CT 09§Venoshock
+15§4§CT 10§Hidden Power
+15§4§CT 11§Sunny Day
+15§4§CT 15§Hyper Beam
+15§4§CT 17§Protect
+15§4§CT 18§Rain Dance
+15§4§CT 20§Safeguard
+15§4§CT 21§Frustration
+15§4§CT 26§Earthquake
+15§4§CT 27§Return
+15§4§CT 29§Psychic
+15§4§CT 30§Shadow Ball
+15§4§CT 32§Double Team
+15§4§CT 37§Sandstorm
+15§4§CT 39§Rock Tomb
+15§4§CT 42§Facade
+15§4§CT 44§Rest
+15§4§CT 45§Attract
+15§4§CT 46§Thief
+15§4§CT 48§Round
+15§4§CT 68§Giga Impact
+15§4§CT 77§Psych Up
+15§4§CT 78§Bulldoze
+15§4§CT 83§Infestation
+15§4§CT 85§Dream Eater
+15§4§CT 87§Swagger
+15§4§CT 88§Sleep Talk
+15§4§CT 90§Substitute
+15§4§CT100§Confide
+== Wormadam-Trash ==
+15§1§Nv  1§Quiver Dance
+15§1§Nv  1§Quiver Dance
+15§1§Nv  1§Metal Burst
+15§1§Nv  1§Sucker Punch
+15§1§Nv  1§Tackle
+15§1§Nv  1§Protect
+15§1§Nv  1§Bug Bite
+15§1§Nv 10§Protect
+15§1§Nv 15§Bug Bite
+15§1§Nv 20§Hidden Power
+15§1§Nv 23§Confusion
+15§1§Nv 26§Mirror Shot
+15§1§Nv 29§Metal Sound
+15§1§Nv 32§Psybeam
+15§1§Nv 35§Captivate
+15§1§Nv 38§Flail
+15§1§Nv 41§Attract
+15§1§Nv 44§Psychic
+15§1§Nv 47§Iron Head
+15§1§Nv 50§Bug Buzz
+15§4§CT 06§Toxic
+15§4§CT 09§Venoshock
+15§4§CT 10§Hidden Power
+15§4§CT 11§Sunny Day
+15§4§CT 15§Hyper Beam
+15§4§CT 17§Protect
+15§4§CT 18§Rain Dance
+15§4§CT 20§Safeguard
+15§4§CT 21§Frustration
+15§4§CT 27§Return
+15§4§CT 29§Psychic
+15§4§CT 30§Shadow Ball
+15§4§CT 32§Double Team
+15§4§CT 42§Facade
+15§4§CT 44§Rest
+15§4§CT 45§Attract
+15§4§CT 46§Thief
+15§4§CT 48§Round
+15§4§CT 68§Giga Impact
+15§4§CT 74§Gyro Ball
+15§4§CT 77§Psych Up
+15§4§CT 83§Infestation
+15§4§CT 85§Dream Eater
+15§4§CT 87§Swagger
+15§4§CT 88§Sleep Talk
+15§4§CT 90§Substitute
+15§4§CT 91§Flash Cannon
+15§4§CT100§Confide
+== Shaymin-Sky ==
+15§1§Nv  1§Growth
+15§1§Nv 10§Magical Leaf
+15§1§Nv 19§Leech Seed
+15§1§Nv 28§Quick Attack
+15§1§Nv 37§Sweet Scent
+15§1§Nv 46§Natural Gift
+15§1§Nv 55§Worry Seed
+15§1§Nv 64§Air Slash
+15§1§Nv 73§Energy Ball
+15§1§Nv 82§Sweet Kiss
+15§1§Nv 91§Leaf Storm
+15§1§Nv100§Seed Flare
+15§4§CT 06§Toxic
+15§4§CT 10§Hidden Power
+15§4§CT 11§Sunny Day
+15§4§CT 15§Hyper Beam
+15§4§CT 17§Protect
+15§4§CT 20§Safeguard
+15§4§CT 21§Frustration
+15§4§CT 22§Solar Beam
+15§4§CT 27§Return
+15§4§CT 29§Psychic
+15§4§CT 32§Double Team
+15§4§CT 42§Facade
+15§4§CT 44§Rest
+15§4§CT 48§Round
+15§4§CT 53§Energy Ball
+15§4§CT 68§Giga Impact
+15§4§CT 75§Swords Dance
+15§4§CT 77§Psych Up
+15§4§CT 86§Grass Knot
+15§4§CT 87§Swagger
+15§4§CT 88§Sleep Talk
+15§4§CT 90§Substitute
+15§4§CT 96§Nature Power
+15§4§CT 99§Dazzling Gleam
+15§4§CT100§Confide
+== Giratina-Origin ==
+15§1§Nv  1§Dragon Breath
+15§1§Nv  1§Scary Face
+15§1§Nv  6§Ominous Wind
+15§1§Nv 10§Ancient Power
+15§1§Nv 15§Slash
+15§1§Nv 19§Shadow Sneak
+15§1§Nv 24§Destiny Bond
+15§1§Nv 28§Dragon Claw
+15§1§Nv 33§Earth Power
+15§1§Nv 37§Aura Sphere
+15§1§Nv 42§Shadow Claw
+15§1§Nv 46§Shadow Force
+15§1§Nv 50§Hex
+15§4§CT 02§Dragon Claw
+15§4§CT 04§Calm Mind
+15§4§CT 05§Roar
+15§4§CT 06§Toxic
+15§4§CT 10§Hidden Power
+15§4§CT 11§Sunny Day
+15§4§CT 15§Hyper Beam
+15§4§CT 17§Protect
+15§4§CT 18§Rain Dance
+15§4§CT 20§Safeguard
+15§4§CT 21§Frustration
+15§4§CT 24§Thunderbolt
+15§4§CT 25§Thunder
+15§4§CT 26§Earthquake
+15§4§CT 27§Return
+15§4§CT 29§Psychic
+15§4§CT 30§Shadow Ball
+15§4§CT 32§Double Team
+15§4§CT 40§Aerial Ace
+15§4§CT 42§Facade
+15§4§CT 44§Rest
+15§4§CT 48§Round
+15§4§CT 49§Echoed Voice
+15§4§CT 51§Steel Wing
+15§4§CT 53§Energy Ball
+15§4§CT 57§Charge Beam
+15§4§CT 59§Brutal Swing
+15§4§CT 61§Will-O-Wisp
+15§4§CT 65§Shadow Claw
+15§4§CT 66§Payback
+15§4§CT 68§Giga Impact
+15§4§CT 71§Stone Edge
+15§4§CT 73§Thunder Wave
+15§4§CT 76§Fly
+15§4§CT 77§Psych Up
+15§4§CT 78§Bulldoze
+15§4§CT 82§Dragon Tail
+15§4§CT 85§Dream Eater
+15§4§CT 87§Swagger
+15§4§CT 88§Sleep Talk
+15§4§CT 90§Substitute
+15§4§CT 97§Dark Pulse
+15§4§CT100§Confide
+15§3§MoveTutor§Draco Meteor
+== Hoopa-Unbound ==
+15§1§Nv  1§Hyperspace Fury
+15§1§Nv  1§Trick
+15§1§Nv  1§Destiny Bond
+15§1§Nv  1§Ally Switch
+15§1§Nv  1§Confusion
+15§1§Nv  6§Astonish
+15§1§Nv 10§Magic Coat
+15§1§Nv 15§Light Screen
+15§1§Nv 19§Psybeam
+15§1§Nv 25§Skill Swap
+15§1§Nv 29§Power Split
+15§1§Nv 29§Guard Split
+15§1§Nv 46§Knock Off
+15§1§Nv 50§Wonder Room
+15§1§Nv 50§Trick Room
+15§1§Nv 55§Dark Pulse
+15§1§Nv 75§Psychic
+15§1§Nv 85§Hyperspace Fury
+15§4§CT 03§Psyshock
+15§4§CT 04§Calm Mind
+15§4§CT 06§Toxic
+15§4§CT 10§Hidden Power
+15§4§CT 11§Sunny Day
+15§4§CT 12§Taunt
+15§4§CT 15§Hyper Beam
+15§4§CT 16§Light Screen
+15§4§CT 17§Protect
+15§4§CT 18§Rain Dance
+15§4§CT 20§Safeguard
+15§4§CT 21§Frustration
+15§4§CT 24§Thunderbolt
+15§4§CT 27§Return
+15§4§CT 29§Psychic
+15§4§CT 30§Shadow Ball
+15§4§CT 31§Brick Break
+15§4§CT 32§Double Team
+15§4§CT 33§Reflect
+15§4§CT 41§Torment
+15§4§CT 42§Facade
+15§4§CT 44§Rest
+15§4§CT 46§Thief
+15§4§CT 48§Round
+15§4§CT 52§Focus Blast
+15§4§CT 53§Energy Ball
+15§4§CT 56§Fling
+15§4§CT 57§Charge Beam
+15§4§CT 60§Quash
+15§4§CT 63§Embargo
+15§4§CT 68§Giga Impact
+15§4§CT 73§Thunder Wave
+15§4§CT 77§Psych Up
+15§4§CT 85§Dream Eater
+15§4§CT 86§Grass Knot
+15§4§CT 87§Swagger
+15§4§CT 88§Sleep Talk
+15§4§CT 90§Substitute
+15§4§CT 92§Trick Room
+15§4§CT 97§Dark Pulse
+15§4§CT100§Confide
+== Meowstic ==
+15§1§Nv  1§Quick Guard
+15§1§Nv  1§Mean Look
+15§1§Nv  1§Helping Hand
+15§1§Nv  1§Scratch
+15§1§Nv  1§Leer
+15§1§Nv  1§Covet
+15§1§Nv  1§Confusion
+15§1§Nv  5§Covet
+15§1§Nv  9§Confusion
+15§1§Nv 13§Light Screen
+15§1§Nv 17§Psybeam
+15§1§Nv 19§Fake Out
+15§1§Nv 22§Disarming Voice
+15§1§Nv 25§Psyshock
+15§1§Nv 28§Charm
+15§1§Nv 31§Miracle Eye
+15§1§Nv 35§Reflect
+15§1§Nv 40§Psychic
+15§1§Nv 43§Role Play
+15§1§Nv 45§Imprison
+15§1§Nv 48§Sucker Punch
+15§1§Nv 50§Misty Terrain
+15§1§Nv 53§Quick Guard
+15§4§CT 01§Work Up
+15§4§CT 03§Psyshock
+15§4§CT 04§Calm Mind
+15§4§CT 06§Toxic
+15§4§CT 10§Hidden Power
+15§4§CT 11§Sunny Day
+15§4§CT 15§Hyper Beam
+15§4§CT 16§Light Screen
+15§4§CT 17§Protect
+15§4§CT 18§Rain Dance
+15§4§CT 20§Safeguard
+15§4§CT 21§Frustration
+15§4§CT 24§Thunderbolt
+15§4§CT 27§Return
+15§4§CT 29§Psychic
+15§4§CT 30§Shadow Ball
+15§4§CT 32§Double Team
+15§4§CT 33§Reflect
+15§4§CT 41§Torment
+15§4§CT 42§Facade
+15§4§CT 44§Rest
+15§4§CT 45§Attract
+15§4§CT 48§Round
+15§4§CT 49§Echoed Voice
+15§4§CT 53§Energy Ball
+15§4§CT 57§Charge Beam
+15§4§CT 66§Payback
+15§4§CT 68§Giga Impact
+15§4§CT 73§Thunder Wave
+15§4§CT 77§Psych Up
+15§4§CT 85§Dream Eater
+15§4§CT 87§Swagger
+15§4§CT 88§Sleep Talk
+15§4§CT 90§Substitute
+15§4§CT 92§Trick Room
+15§4§CT 97§Dark Pulse
+15§4§CT100§Confide
+15§2§EggMove§Trick
+15§2§EggMove§Yawn
+15§2§EggMove§Assist
+15§2§EggMove§Barrier
+== Keldeo-Resolute ==
+15§1§Nv  1§Aqua Jet
+15§1§Nv  1§Leer
+15§1§Nv  1§Double Kick
+15§1§Nv  1§Bubble Beam
+15§1§Nv  7§Double Kick
+15§1§Nv 13§Bubble Beam
+15§1§Nv 19§Take Down
+15§1§Nv 25§Helping Hand
+15§1§Nv 31§Retaliate
+15§1§Nv 37§Aqua Tail
+15§1§Nv 43§Sacred Sword
+15§1§Nv 49§Swords Dance
+15§1§Nv 55§Quick Guard
+15§1§Nv 61§Work Up
+15§1§Nv 67§Hydro Pump
+15§1§Nv 73§Close Combat
+15§4§CT 01§Work Up
+15§4§CT 04§Calm Mind
+15§4§CT 05§Roar
+15§4§CT 06§Toxic
+15§4§CT 07§Hail
+15§4§CT 10§Hidden Power
+15§4§CT 12§Taunt
+15§4§CT 15§Hyper Beam
+15§4§CT 17§Protect
+15§4§CT 18§Rain Dance
+15§4§CT 20§Safeguard
+15§4§CT 21§Frustration
+15§4§CT 27§Return
+15§4§CT 32§Double Team
+15§4§CT 33§Reflect
+15§4§CT 40§Aerial Ace
+15§4§CT 42§Facade
+15§4§CT 44§Rest
+15§4§CT 48§Round
+15§4§CT 52§Focus Blast
+15§4§CT 54§False Swipe
+15§4§CT 55§Scald
+15§4§CT 68§Giga Impact
+15§4§CT 71§Stone Edge
+15§4§CT 75§Swords Dance
+15§4§CT 77§Psych Up
+15§4§CT 81§X-Scissor
+15§4§CT 84§Poison Jab
+15§4§CT 87§Swagger
+15§4§CT 88§Sleep Talk
+15§4§CT 90§Substitute
+15§4§CT 94§Surf
+15§4§CT100§Confide
+== Tornadus-Therian ==
+15§1§Nv  1§Thrash
+15§1§Nv  1§Hammer Arm
+15§1§Nv  1§Hurricane
+15§1§Nv  1§Uproar
+15§1§Nv  1§Astonish
+15§1§Nv  1§Gust
+15§1§Nv  1§Swagger
+15§1§Nv  7§Bite
+15§1§Nv 13§Revenge
+15§1§Nv 19§Air Cutter
+15§1§Nv 25§Extrasensory
+15§1§Nv 31§Agility
+15§1§Nv 37§Air Slash
+15§1§Nv 43§Crunch
+15§1§Nv 49§Tailwind
+15§1§Nv 55§Rain Dance
+15§1§Nv 61§Hurricane
+15§1§Nv 67§Dark Pulse
+15§1§Nv 73§Hammer Arm
+15§1§Nv 79§Thrash
+15§4§CT 06§Toxic
+15§4§CT 08§Bulk Up
+15§4§CT 10§Hidden Power
+15§4§CT 12§Taunt
+15§4§CT 15§Hyper Beam
+15§4§CT 17§Protect
+15§4§CT 18§Rain Dance
+15§4§CT 21§Frustration
+15§4§CT 23§Smack Down
+15§4§CT 27§Return
+15§4§CT 29§Psychic
+15§4§CT 31§Brick Break
+15§4§CT 32§Double Team
+15§4§CT 34§Sludge Wave
+15§4§CT 36§Sludge Bomb
+15§4§CT 40§Aerial Ace
+15§4§CT 41§Torment
+15§4§CT 42§Facade
+15§4§CT 44§Rest
+15§4§CT 45§Attract
+15§4§CT 46§Thief
+15§4§CT 48§Round
+15§4§CT 52§Focus Blast
+15§4§CT 56§Fling
+15§4§CT 58§Sky Drop
+15§4§CT 59§Brutal Swing
+15§4§CT 62§Acrobatics
+15§4§CT 63§Embargo
+15§4§CT 66§Payback
+15§4§CT 68§Giga Impact
+15§4§CT 76§Fly
+15§4§CT 86§Grass Knot
+15§4§CT 87§Swagger
+15§4§CT 88§Sleep Talk
+15§4§CT 89§U-turn
+15§4§CT 90§Substitute
+15§4§CT 97§Dark Pulse
+15§4§CT100§Confide
+== Thundurus-Therian ==
+15§1§Nv  1§Thrash
+15§1§Nv  1§Hammer Arm
+15§1§Nv  1§Nasty Plot
+15§1§Nv  1§Uproar
+15§1§Nv  1§Astonish
+15§1§Nv  1§Thunder Shock
+15§1§Nv  1§Swagger
+15§1§Nv  7§Bite
+15§1§Nv 13§Revenge
+15§1§Nv 19§Shock Wave
+15§1§Nv 25§Heal Block
+15§1§Nv 31§Agility
+15§1§Nv 37§Discharge
+15§1§Nv 43§Crunch
+15§1§Nv 49§Charge
+15§1§Nv 55§Nasty Plot
+15§1§Nv 61§Thunder
+15§1§Nv 67§Dark Pulse
+15§1§Nv 73§Hammer Arm
+15§1§Nv 79§Thrash
+15§4§CT 06§Toxic
+15§4§CT 08§Bulk Up
+15§4§CT 10§Hidden Power
+15§4§CT 12§Taunt
+15§4§CT 15§Hyper Beam
+15§4§CT 17§Protect
+15§4§CT 18§Rain Dance
+15§4§CT 21§Frustration
+15§4§CT 23§Smack Down
+15§4§CT 24§Thunderbolt
+15§4§CT 25§Thunder
+15§4§CT 27§Return
+15§4§CT 29§Psychic
+15§4§CT 31§Brick Break
+15§4§CT 32§Double Team
+15§4§CT 34§Sludge Wave
+15§4§CT 36§Sludge Bomb
+15§4§CT 41§Torment
+15§4§CT 42§Facade
+15§4§CT 44§Rest
+15§4§CT 45§Attract
+15§4§CT 46§Thief
+15§4§CT 48§Round
+15§4§CT 52§Focus Blast
+15§4§CT 56§Fling
+15§4§CT 57§Charge Beam
+15§4§CT 58§Sky Drop
+15§4§CT 59§Brutal Swing
+15§4§CT 63§Embargo
+15§4§CT 66§Payback
+15§4§CT 68§Giga Impact
+15§4§CT 72§Volt Switch
+15§4§CT 73§Thunder Wave
+15§4§CT 76§Fly
+15§4§CT 86§Grass Knot
+15§4§CT 87§Swagger
+15§4§CT 88§Sleep Talk
+15§4§CT 89§U-turn
+15§4§CT 90§Substitute
+15§4§CT 91§Flash Cannon
+15§4§CT 93§Wild Charge
+15§4§CT 97§Dark Pulse
+15§4§CT100§Confide
+== Landorus-Therian ==
+15§1§Nv  1§Outrage
+15§1§Nv  1§Hammer Arm
+15§1§Nv  1§Fissure
+15§1§Nv  1§Block
+15§1§Nv  1§Mud Shot
+15§1§Nv  1§Rock Tomb
+15§1§Nv  1§Imprison
+15§1§Nv  7§Punishment
+15§1§Nv 13§Bulldoze
+15§1§Nv 19§Rock Throw
+15§1§Nv 25§Extrasensory
+15§1§Nv 31§Swords Dance
+15§1§Nv 37§Earth Power
+15§1§Nv 43§Rock Slide
+15§1§Nv 49§Earthquake
+15§1§Nv 55§Sandstorm
+15§1§Nv 61§Fissure
+15§1§Nv 67§Stone Edge
+15§1§Nv 73§Hammer Arm
+15§1§Nv 79§Outrage
+15§4§CT 04§Calm Mind
+15§4§CT 06§Toxic
+15§4§CT 08§Bulk Up
+15§4§CT 10§Hidden Power
+15§4§CT 15§Hyper Beam
+15§4§CT 17§Protect
+15§4§CT 21§Frustration
+15§4§CT 23§Smack Down
+15§4§CT 26§Earthquake
+15§4§CT 27§Return
+15§4§CT 29§Psychic
+15§4§CT 31§Brick Break
+15§4§CT 32§Double Team
+15§4§CT 34§Sludge Wave
+15§4§CT 36§Sludge Bomb
+15§4§CT 37§Sandstorm
+15§4§CT 39§Rock Tomb
+15§4§CT 42§Facade
+15§4§CT 44§Rest
+15§4§CT 45§Attract
+15§4§CT 48§Round
+15§4§CT 52§Focus Blast
+15§4§CT 56§Fling
+15§4§CT 59§Brutal Swing
+15§4§CT 64§Explosion
+15§4§CT 66§Payback
+15§4§CT 68§Giga Impact
+15§4§CT 69§Rock Polish
+15§4§CT 71§Stone Edge
+15§4§CT 75§Swords Dance
+15§4§CT 76§Fly
+15§4§CT 78§Bulldoze
+15§4§CT 80§Rock Slide
+15§4§CT 86§Grass Knot
+15§4§CT 87§Swagger
+15§4§CT 88§Sleep Talk
+15§4§CT 89§U-turn
+15§4§CT 90§Substitute
+15§4§CT100§Confide

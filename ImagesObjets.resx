@@ -1,0 +1,1183 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="_01_01_pierre_aube" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_01_01_pierre_aube.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_01_02_pierre_eau" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_01_02_pierre_eau.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_01_03_pierre_eclat" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_01_03_pierre_eclat.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_01_04_pierre_feu" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_01_04_pierre_feu.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_01_05_pierre_foudre" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_01_05_pierre_foudre.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_01_06_pierre_lune" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_01_06_pierre_lune.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_01_07_pierre_nuit" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_01_07_pierre_nuit.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_01_08_pierre_plante" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_01_08_pierre_plante.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_01_09_pierre_soleil" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_01_09_pierre_soleil.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_01_10_vase_scelle" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_01_10_vase_scelle.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_01_11_pierre_glace" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_01_11_pierre_glace.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_01_12_nectar_mauve" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_01_12_nectar_mauve.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_01_13_nectar_rouge" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_01_13_nectar_rouge.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_01_14_nectar_jaune" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_01_14_nectar_jaune.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_01_15_nectar_rose" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_01_15_nectar_rose.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_01_16_pomme_acidulee" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_01_16_pomme_acidulee.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_01_17_pomme_sucree" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_01_17_pomme_sucree.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_01_18_theiere_ebrechee" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_01_18_theiere_ebrechee.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_01_19_theiere_felee" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_01_19_theiere_felee.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_01_20_epee_rouillee" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_01_20_epee_rouillee.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_01_21_bouclier_rouille" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_01_21_bouclier_rouille.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_01_absolite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_01_absolite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_02_alakazamite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_02_alakazamite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_03_altarite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_03_altarite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_04_blizzarite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_04_blizzarite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_05_branettite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_05_branettite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_06_brasegalite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_06_brasegalite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_07_cameruptite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_07_cameruptite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_08_carchacrokite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_08_carchacrokite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_09_charminite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_09_charminite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_10_cizayoxite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_10_cizayoxite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_11_dardargnite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_11_dardargnite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_12_demolossite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_12_demolossite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_13_diancite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_13_diancite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_14_dracaufite_x" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_14_dracaufite_x.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_15_dracaufite_y" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_15_dracaufite_y.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_16_drattakite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_16_drattakite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_17_ectoplasmite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_17_ectoplasmite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_18_elecsprinite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_18_elecsprinite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_19_flagadossite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_19_flagadossite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_20_florizarite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_20_florizarite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_21_galekinguite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_21_galekinguite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_22_gallamite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_22_gallamite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_23_gardevoirite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_23_gardevoirite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_24_jungkite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_24_jungkite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_25_kangourexite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_25_kangourexite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_26_laggronite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_26_laggronite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_27_latiasite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_27_latiasite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_28_latiosite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_28_latiosite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_29_leviatorite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_29_leviatorite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_30_lockpinite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_30_lockpinite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_31_lucarite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_31_lucarite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_32_metalossite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_32_metalossite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_33_mewtoite_x" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_33_mewtoite_x.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_34_mewtoite_y" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_34_mewtoite_y.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_35_mysdibulite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_35_mysdibulite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_36_nanmeouite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_36_nanmeouite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_37_oniglalite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_37_oniglalite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_38_pharampite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_38_pharampite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_39_pteraite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_39_pteraite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_40_roucarnite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_40_roucarnite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_41_scarabrutite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_41_scarabrutite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_42_scarhinoite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_42_scarhinoite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_43_sharpedite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_43_sharpedite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_44_steelixite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_44_steelixite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_45_tenefixite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_45_tenefixite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_46_tortankite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_46_tortankite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_47_tyranocifite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_47_tyranocifite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_48_gemme_bleue" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_48_gemme_bleue.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_02_49_gemme_rouge" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_02_49_gemme_rouge.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_03_01_ameliorator" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_03_01_ameliorator.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_03_02_cd_douteux" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_03_02_cd_douteux.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_03_03_chantibonbon" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_03_03_chantibonbon.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_03_04_electriseur" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_03_04_electriseur.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_03_05_magmariseur" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_03_05_magmariseur.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_03_06_pierre_ovale" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_03_06_pierre_ovale.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_03_07_protecteur" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_03_07_protecteur.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_03_08_sachet_senteur" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_03_08_sachet_senteur.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_03_09_tissu_fauche" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_03_09_tissu_fauche.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_03_10_ecaille_draco" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_03_10_ecaille_draco.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_03_11_bel_ecaille" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_03_11_bel_ecaille.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_01_croc_rasoir" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_01_croc_rasoir.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_02_dent_ocean" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_02_dent_ocean.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_03_ecaille_ocean" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_03_ecaille_ocean.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_04_griffe_rasoir" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_04_griffe_rasoir.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_05_peau_metal" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_05_peau_metal.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_06_roche_royale" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_06_roche_royale.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_07_accroc_griffe" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_07_accroc_griffe.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_08_aimant" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_08_aimant.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_09_balle_fer" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_09_balle_fer.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_10_balle_lumiere" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_10_balle_lumiere.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_11_ballon" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_11_ballon.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_12_bande_etreinte" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_12_bande_etreinte.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_13_bandeau" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_13_bandeau.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_14_bandeau_choix" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_14_bandeau_choix.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_15_baton" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_15_baton.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_16_bandeau_muscle" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_16_bandeau_muscle.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_17_bec_pointu" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_17_bec_pointu.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_18_boue_noire" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_18_boue_noire.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_19_casque_brut" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_19_casque_brut.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_20_ceinture_force" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_20_ceinture_force.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_21_ceinture_noire" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_21_ceinture_noire.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_22_ceinture_pro" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_22_ceinture_pro.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_23_charbon" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_23_charbon.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_24_croc_dragon" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_24_croc_dragon.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_25_cuiller_tordue" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_25_cuiller_tordue.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_26_eau_mystique" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_26_eau_mystique.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_27_evoluroc" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_27_evoluroc.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_28_glace_eternelle" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_28_glace_eternelle.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_29_grain_miracle" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_29_grain_miracle.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_30_grelot_coque" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_30_grelot_coque.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_31_grosse_racine" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_31_grosse_racine.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_32_lentille_zoom" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_32_lentille_zoom.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_33_lentilscope" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_33_lentilscope.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_34_loupe" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_34_loupe.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_35_lumargile" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_35_lumargile.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_36_lunettes_choix" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_36_lunettes_choix.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_37_lunettes_filtre" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_37_lunettes_filtre.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_38_lunettes_noires" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_38_lunettes_noires.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_39_lunettes_sages" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_39_lunettes_sages.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_40_masse_os" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_40_masse_os.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_41_metronome" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_41_metronome.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_42_mouchoir_choix" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_42_mouchoir_choix.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_43_mouchoir_soie" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_43_mouchoir_soie.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_44_noeud_destin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_44_noeud_destin.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_45_orbe_adamant" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_45_orbe_adamant.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_46_orbe_flamme" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_46_orbe_flamme.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_47_orbe_perle" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_47_orbe_perle.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_48_orbe_platine" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_48_orbe_platine.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_49_orbe_toxique" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_49_orbe_toxique.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_50_orbe_vie" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_50_orbe_vie.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_51_pic_venin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_51_pic_venin.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_52_pierrallegee" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_52_pierrallegee.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_53_pierre_dure" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_53_pierre_dure.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_54_piquants" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_54_piquants.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_55_poing_chance" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_55_poing_chance.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_56_poudre_argentee" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_56_poudre_argentee.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_57_poudre_claire" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_57_poudre_claire.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_58_poudre_metal" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_58_poudre_metal.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_59_poudre_vite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_59_poudre_vite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_60_ralentiqueue" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_60_ralentiqueue.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_61_restes" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_61_restes.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_62_roche_chaude" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_62_roche_chaude.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_63_roche_glace" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_63_roche_glace.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_64_roche_humide" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_64_roche_humide.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_65_roche_lisse" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_65_roche_lisse.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_66_rosee_ame" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_66_rosee_ame.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_67_rune_sort" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_67_rune_sort.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_68_sable_doux" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_68_sable_doux.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_69_veste_combat" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_69_veste_combat.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_70_vive_griffe" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_70_vive_griffe.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_71_graine_electrik" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_71_graine_electrik.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_72_graine_herbe" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_72_graine_herbe.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_73_graine_brume" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_73_graine_brume.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_74_graine_psychique" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_74_graine_psychique.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_75_champ_duit" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_75_champ_duit.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_76_pare_effet" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_76_pare_effet.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_77_grosses_bottes" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_77_grosses_bottes.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_04_78_parapluie_solide" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_04_78_parapluie_solide.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_05_01_boule_de_neige" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_05_01_boule_de_neige.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_05_02_bouton_fuite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_05_02_bouton_fuite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_05_03_bulbe" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_05_03_bulbe.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_05_04_carapace_mue" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_05_04_carapace_mue.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_05_05_carton_rouge" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_05_05_carton_rouge.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_05_06_herbe_mental" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_05_06_herbe_mental.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_05_07_herbe_pouvoir" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_05_07_herbe_pouvoir.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_05_08_herbe_blanche" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_05_08_herbe_blanche.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_05_09_joyau_normal" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_05_09_joyau_normal.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_05_10_jus_de_baie" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_05_10_jus_de_baie.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_05_11_lichen_lumineux" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_05_11_lichen_lumineux.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_05_12_pile" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_05_12_pile.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_05_13_vulne_assurance" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_05_13_vulne_assurance.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_05_14_assurance_echec" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_05_14_assurance_echec.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_05_15_sac_fuite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_05_15_sac_fuite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_05_16_chariot_distordu" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_05_16_chariot_distordu.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_05_17_spray_gorge" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_05_17_spray_gorge.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_06_01_encens_bizarre" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_06_01_encens_bizarre.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_06_02_encens_doux" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_06_02_encens_doux.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_06_03_encens_fleur" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_06_03_encens_fleur.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_06_04_encens_mer" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_06_04_encens_mer.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_06_05_encens_plein" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_06_05_encens_plein.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_06_06_encens_pur" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_06_06_encens_pur.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_06_07_encens_roc" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_06_07_encens_roc.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_06_08_encens_vague" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_06_08_encens_vague.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_06_09_encens_veine" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_06_09_encens_veine.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_07_01_plaque_ciel" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_07_01_plaque_ciel.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_07_02_plaque_draco" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_07_02_plaque_draco.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_07_03_plaque_esprit" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_07_03_plaque_esprit.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_07_04_plaque_fanto" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_07_04_plaque_fanto.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_07_05_plaque_fer" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_07_05_plaque_fer.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_07_06_plaque_flamme" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_07_06_plaque_flamme.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_07_07_plaque_glace" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_07_07_plaque_glace.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_07_08_plaque_herbe" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_07_08_plaque_herbe.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_07_09_plaque_hydro" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_07_09_plaque_hydro.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_07_10_plaque_insect" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_07_10_plaque_insect.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_07_11_plaque_ombre" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_07_11_plaque_ombre.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_07_12_plaque_pixie" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_07_12_plaque_pixie.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_07_13_plaque_poing" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_07_13_plaque_poing.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_07_14_plaque_roc" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_07_14_plaque_roc.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_07_15_plaque_terre" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_07_15_plaque_terre.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_07_16_plaque_toxic" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_07_16_plaque_toxic.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_07_17_plaque_volt" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_07_17_plaque_volt.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_08_01_baie_abriko" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_08_01_baie_abriko.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_08_02_baie_alga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_08_02_baie_alga.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_08_03_baie_cobaba" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_08_03_baie_cobaba.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_08_04_baie_lingan" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_08_04_baie_lingan.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_08_05_baie_maron" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_08_05_baie_maron.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_08_06_baie_myrte" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_08_06_baie_myrte.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_08_07_baie_nanone" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_08_07_baie_nanone.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_08_08_baie_oran" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_08_08_baie_oran.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_08_09_baie_palma" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_08_09_baie_palma.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_08_10_baie_pocpoc" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_08_10_baie_pocpoc.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_08_11_baie_pommo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_08_11_baie_pommo.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_08_12_baie_remu" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_08_12_baie_remu.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_08_13_baie_siam" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_08_13_baie_siam.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_08_14_baie_wiki" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_08_14_baie_wiki.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_09_01_baie_babiri" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_09_01_baie_babiri.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_09_02_baie_durin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_09_02_baie_durin.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_09_03_baie_fraive" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_09_03_baie_fraive.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_09_04_baie_frista" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_09_04_baie_frista.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_09_05_baie_gowav" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_09_05_baie_gowav.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_09_06_baie_kebia" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_09_06_baie_kebia.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_09_07_baie_lonme" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_09_07_baie_lonme.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_09_08_baie_micle" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_09_08_baie_micle.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_09_09_baie_panga" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_09_09_baie_panga.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_09_10_baie_prine" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_09_10_baie_prine.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_09_11_baie_rabuta" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_09_11_baie_rabuta.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_09_12_baie_ratam" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_09_12_baie_ratam.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_09_13_baie_repoi" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_09_13_baie_repoi.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_09_14_baie_sailak" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_09_14_baie_sailak.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_09_15_baie_stekpa" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_09_15_baie_stekpa.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_10_01_baie_ceriz" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_10_01_baie_ceriz.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_10_02_baie_cherim" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_10_02_baie_cherim.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_10_03_baie_chocco" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_10_03_baie_chocco.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_10_04_baie_figuy" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_10_04_baie_figuy.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_10_05_baie_fraigo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_10_05_baie_fraigo.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_10_06_baie_framby" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_10_06_baie_framby.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_10_07_baie_grena" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_10_07_baie_grena.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_10_08_baie_mepo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_10_08_baie_mepo.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_10_09_baie_pomroz" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_10_09_baie_pomroz.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_10_10_baie_selro" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_10_10_baie_selro.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_10_11_baie_tamato" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_10_11_baie_tamato.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_10_12_baie_yapap" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_10_12_baie_yapap.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_11_01_baie_charti" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_11_01_baie_charti.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_11_02_baie_enigma" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_11_02_baie_enigma.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_11_03_baie_jacoba" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_11_03_baie_jacoba.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_11_04_baie_jouca" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_11_04_baie_jouca.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_11_05_baie_lichii" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_11_05_baie_lichii.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_11_06_baie_nanana" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_11_06_baie_nanana.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_11_07_baie_papaya" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_11_07_baie_papaya.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_11_08_baie_parma" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_11_08_baie_parma.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_11_09_baie_rangma" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_11_09_baie_rangma.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_11_10_baie_resin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_11_10_baie_resin.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_11_11_baie_sitrus" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_11_11_baie_sitrus.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_11_12_baie_tronci" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_11_12_baie_tronci.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_11_13_baie_willia" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_11_13_baie_willia.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_11_14_baie_zalis" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_11_14_baie_zalis.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_12_01_baie_eka" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_12_01_baie_eka.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_12_02_baie_kika" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_12_02_baie_kika.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_12_03_baie_kiwan" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_12_03_baie_kiwan.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_12_04_baie_lampou" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_12_04_baie_lampou.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_12_05_baie_lansat" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_12_05_baie_lansat.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_12_06_baie_mago" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_12_06_baie_mago.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_12_07_baie_mangou" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_12_07_baie_mangou.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_12_08_baie_nanab" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_12_08_baie_nanab.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_12_09_baie_pecha" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_12_09_baie_pecha.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_12_10_baie_pitaye" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_12_10_baie_pitaye.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_12_11_baie_qualot" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_12_11_baie_qualot.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_12_12_baie_sedra" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_12_12_baie_sedra.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_13_01_pokeball" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_13_01_pokeball.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_13_02_superball" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_13_02_superball.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_13_03_hyperball" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_13_03_hyperball.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_13_04_masterball" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_13_04_masterball.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_13_05_bisball" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_13_05_bisball.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_13_06_chronoball" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_13_06_chronoball.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_13_07_faibloball" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_13_07_faibloball.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_13_08_filetball" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_13_08_filetball.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_13_09_honorball" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_13_09_honorball.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_13_10_luxeball" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_13_10_luxeball.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_13_11_memoireball" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_13_11_memoireball.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_13_12_rapideball" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_13_12_rapideball.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_13_13_reveball" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_13_13_reveball.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_13_14_scubaball" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_13_14_scubaball.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_13_15_soinball" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_13_15_soinball.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_13_16_sombreball" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_13_16_sombreball.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_13_17_ultra_ball" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_13_17_ultra_ball.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_14_01_module_aqua" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_14_01_module_aqua.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_14_02_module_choc" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_14_02_module_choc.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_14_03_module_cryo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_14_03_module_cryo.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_14_04_module_pyro" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_14_04_module_pyro.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_15_01_balle_lumiere" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_15_01_balle_lumiere.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_15_02_bandeau_pouvoir" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_15_02_bandeau_pouvoir.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_15_03_bracelet_macho" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_15_03_bracelet_macho.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_15_04_ceinture_pouvoir" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_15_04_ceinture_pouvoir.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_15_05_chaine_pouvoir" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_15_05_chaine_pouvoir.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_15_06_lentille_pouvoir" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_15_06_lentille_pouvoir.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_15_07_poids_pouvoir" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_15_07_poids_pouvoir.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_15_08_poignet_pouvoir" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_15_08_poignet_pouvoir.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_15_09_pierre_stase" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_15_09_pierre_stase.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_15_10_oeuf_chance" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_15_10_oeuf_chance.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_15_11_capsule_argent" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_15_11_capsule_argent.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_15_12_capsule_or" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_15_12_capsule_or.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_16_01_rune_purifiante" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_16_01_rune_purifiante.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_16_02_ecaille_coeur" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_16_02_ecaille_coeur.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_16_03_grande_perle" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_16_03_grande_perle.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_16_04_gros_champi" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_16_04_gros_champi.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_16_05_morceau_etoile" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_16_05_morceau_etoile.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_16_06_pepite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_16_06_pepite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_16_07_perle" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_16_07_perle.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_16_08_petit_champi" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_16_08_petit_champi.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_16_09_poussiere_etoile" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_16_09_poussiere_etoile.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_17_01_galette_illumis" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_17_01_galette_illumis.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_17_02_super_bonbon" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_17_02_super_bonbon.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_17_03_pp_max" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_17_03_pp_max.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_17_04_lait_meumeu" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_17_04_lait_meumeu.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_17_05_pilule_talent" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_17_05_pilule_talent.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_17_06_miel" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_17_06_miel.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_18_01_attaque_plus" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_18_01_attaque_plus.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_18_02_defense_plus" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_18_02_defense_plus.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_18_03_def_spe_plus" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_18_03_def_spe_plus.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_18_04_defense_speciale" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_18_04_defense_speciale.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_18_05_muscle_plus" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_18_05_muscle_plus.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_18_06_special_plus" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_18_06_special_plus.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_18_07_vitesse_plus" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_18_07_vitesse_plus.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_18_08_precision_plus" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_18_08_precision_plus.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_18_09_orbe_frousse" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_18_09_orbe_frousse.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_01_metallozelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_01_metallozelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_02_combazelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_02_combazelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_03_dracozelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_03_dracozelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_04_aquazelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_04_aquazelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_05_voltazelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_05_voltazelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_06_nymphezelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_06_nymphezelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_07_pyrozelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_07_pyrozelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_08_cryozelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_08_cryozelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_09_insectozelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_09_insectozelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_10_normazelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_10_normazelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_11_florazelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_11_florazelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_12_toxizelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_12_toxizelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_13_psychezelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_13_psychezelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_14_rocazelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_14_rocazelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_15_terrazelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_15_terrazelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_16_spectrozelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_16_spectrozelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_17_tenebrozelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_17_tenebrozelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_18_aerozelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_18_aerozelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_19_aloraizelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_19_aloraizelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_20_archezelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_20_archezelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_21_evolizelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_21_evolizelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_22_felinozelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_22_felinozelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_23_oratozelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_23_oratozelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_24_pikazelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_24_pikazelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_25_ronflezelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_25_ronflezelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_26_tokozelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_26_tokozelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_27_mewzelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_27_mewzelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_19_28_marshadozelite" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>Images\objets\_19_28_marshadozelite.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+</root>

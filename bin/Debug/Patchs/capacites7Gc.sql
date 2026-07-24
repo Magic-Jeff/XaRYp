@@ -1,0 +1,85 @@
+//[Deoxys] Attack Forme
+//[Deoxys] Defense Forme
+//[Deoxys] Speed Forme
+//[Shaymin] Sky Forme
+//[Giratina] Origin Forme
+//[Rotom] Heat Rotom
+//[Rotom] Wash Rotom
+//[Rotom] Frost Rotom
+//[Rotom] Fan Rotom
+//[Rotom] Mow Rotom
+//[Castform] Sunny Form
+//[Castform] Rainy Form
+//[Castform] Snowy Form
+//[Cherrim] Sunshine Form
+//[Basculin] Blue-Striped Form
+//[Darmanitan] Zen Mode
+//[Meloetta] Pirouette Forme
+//[Kyurem] White Kyurem
+//[Kyurem] Black Kyurem
+//[Keldeo] Resolute Form
+//[Tornadus] Therian Forme
+//[Thundurus] Therian Forme
+//[Landorus] Therian Forme
+//[Gengar] Mega Gengar
+DELETE FROM Forme_Attaque WHERE idSerie=15 AND idForme=2009;
+INSERT INTO Forme_Attaque SELECT 
+//[Gardevoir] Mega Gardevoir
+//[Ampharos] Mega Ampharos
+//[Venusaur] Mega Venusaur
+//[Charizard] Mega Charizard X
+//[Charizard] Mega Charizard Y
+//[Mewtwo] Mega Mewtwo X
+//[Mewtwo] Mega Mewtwo Y
+//[Blaziken] Mega Blaziken
+//[Medicham] Mega Medicham
+//[Houndoom] Mega Houndoom
+//[Aggron] Mega Aggron
+//[Banette] Mega Banette
+//[Tyranitar] Mega Tyranitar
+//[Scizor] Mega Scizor
+//[Pinsir] Mega Pinsir
+//[Aerodactyl] Mega Aerodactyl
+//[Lucario] Mega Lucario
+//[Abomasnow] Mega Abomasnow
+//[Aegislash] Blade Forme
+//[Blastoise] Mega Blastoise
+//[Kangaskhan] Mega Kangaskhan
+//[Gyarados] Mega Gyarados
+//[Absol] Mega Absol
+//[Alakazam] Mega Alakazam
+//[Heracross] Mega Heracross
+//[Mawile] Mega Mawile
+//[Manectric] Mega Manectric
+//[Garchomp] Mega Garchomp
+//[Latios] Mega Latios
+//[Latias] Mega Latias
+//[Swampert] Mega Swampert
+//[Sceptile] Mega Sceptile
+//[Sableye] Mega Sableye
+//[Altaria] Mega Altaria
+//[Gallade] Mega Gallade
+//[Audino] Mega Audino
+//[Sharpedo] Mega Sharpedo
+//[Slowbro] Mega Slowbro
+//[Steelix] Mega Steelix
+//[Pidgeot] Mega Pidgeot
+//[Glalie] Mega Glalie
+//[Diancie] Mega Diancie
+//[Metagross] Mega Metagross
+//[Kyogre] Primal Reversion
+//[Groudon] Primal Reversion
+//[Rayquaza] Mega Rayquaza
+//[Hoopa] Hoopa Unbound
+//[Camerupt] Mega Camerupt
+//[Lopunny] Mega Lopunny
+//[Salamence] Mega Salamence
+//[Beedrill] Mega Beedrill
+//[Wishiwashi] School Form
+//[Oricorio] Pom-Pom Style
+//[Oricorio] Pa’u Style
+//[Oricorio] Sensu Style
+//[Greninja] Ash-Greninja
+//[Zygarde] 10% Forme
+//[Zygarde] Complete Forme
+//[Minior] Violet Core

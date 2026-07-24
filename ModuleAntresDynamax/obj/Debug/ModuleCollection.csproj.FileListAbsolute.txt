@@ -1,0 +1,13 @@
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleCollection\bin\Debug\System.Net.Http.dll
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleCollection\bin\Debug\System.Data.SQLite.dll
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleCollection\bin\Debug\System.Net.Http.xml
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleCollection\bin\Debug\Xaryp.pdb
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleCollection\bin\Debug\System.Data.SQLite.pdb
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleCollection\obj\Debug\ModuleCollection.csprojResolveAssemblyReference.cache
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleCollection\obj\Debug\Xaryp.Composants.Pieces.pcPkAlola.resources
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleCollection\obj\Debug\ModuleCollection.csproj.GenerateResource.Cache
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleCollection\obj\Debug\ModuleCollection.ImagesCollection.resources
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleCollection\bin\Debug\XaRYpModuleCollection.dll
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleCollection\bin\Debug\XaRYpModuleCollection.pdb
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleCollection\obj\Debug\XaRYpModuleCollection.dll
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleCollection\obj\Debug\XaRYpModuleCollection.pdb

@@ -1,0 +1,13 @@
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleEmnoria\bin\Release\XaRYpModuleEmnoria.dll
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleEmnoria\bin\Release\XaRYpModuleEmnoria.pdb
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleEmnoria\bin\Release\System.Net.Http.dll
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleEmnoria\bin\Release\System.Data.SQLite.dll
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleEmnoria\bin\Release\System.Net.Http.xml
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleEmnoria\bin\Release\Xaryp.pdb
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleEmnoria\bin\Release\System.Data.SQLite.pdb
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleEmnoria\obj\Release\ModuleEmnoria.csprojResolveAssemblyReference.cache
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleEmnoria\obj\Release\ModuleEmnoria.Forms.FrmEmnoria.resources
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleEmnoria\obj\Release\ModuleEmnoria.ImagesEmnoria.resources
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleEmnoria\obj\Release\ModuleEmnoria.csproj.GenerateResource.Cache
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleEmnoria\obj\Release\XaRYpModuleEmnoria.dll
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleEmnoria\obj\Release\XaRYpModuleEmnoria.pdb

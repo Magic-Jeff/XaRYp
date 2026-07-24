@@ -1,0 +1,6 @@
+core.saveselectedgame=oui
+core.saveselectedmodeaffpk=oui
+core.savelastfolder=non
+core.selectedgame=33
+core.selectedmodeaffpk=2
+core.lastfolder=C:\Users\Jeff\Documents\_Equipes pokemon

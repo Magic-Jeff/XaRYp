@@ -1,0 +1,16 @@
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleAntresDynamax\obj\Debug\ModuleAntresDynamax.csprojResolveAssemblyReference.cache
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleAntresDynamax\obj\Debug\ModuleAntresDynamax.csproj.GenerateResource.Cache
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleAntresDynamax\obj\Debug\ModuleAntresDynamax.ImagesAntresDynamax.resources
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleAntresDynamax\bin\Debug\XaRYpModuleAntresDynamax.dll
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleAntresDynamax\bin\Debug\XaRYpModuleAntresDynamax.pdb
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleAntresDynamax\bin\Debug\System.Net.Http.dll
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleAntresDynamax\bin\Debug\System.Data.SQLite.dll
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleAntresDynamax\bin\Debug\System.Net.Http.xml
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleAntresDynamax\bin\Debug\Xaryp.pdb
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleAntresDynamax\bin\Debug\System.Data.SQLite.pdb
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleAntresDynamax\obj\Debug\XaRYpModuleAntresDynamax.dll
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleAntresDynamax\obj\Debug\XaRYpModuleAntresDynamax.pdb
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleAntresDynamax\obj\Debug\ModuleAntresDynamax.frmAntres.resources
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleAntresDynamax\bin\Debug\Properties\app.manifest
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleAntresDynamax\bin\Debug\Xaryp.exe
+C:\Users\Jeff\Documents\Developpement\C# 2015\Xaryp\Xaryp2\ModuleAntresDynamax\obj\Debug\ModuleAntresDynamax.Resources.resources
